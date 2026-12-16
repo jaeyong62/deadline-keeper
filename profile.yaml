@@ -1,0 +1,30 @@
+# '마감이'가 도와줄 한 사람
+name: 재용
+birth_date: "2008-01-01"          # 만 나이는 코드가 계산한다 (공개 저장소용으로 연 단위만 실제와 맞춘 값)
+timezone: Asia/Seoul
+region: 서울특별시
+school_level: 고등학교 3학년       # 2027년 서울 소재 대학 진학 예정
+is_student: true
+household: 다자녀 3자녀 중 셋째
+
+interests:
+  - 공모전
+  - 해커톤
+  - 장학금
+  - 경품
+  - 체험단
+
+# 개인화 데모: 이 값을 바꾸면 에이전트의 후보 선택이 달라져야 한다.
+preferences:
+  exclude_if_video_required: false   # true로 바꾸면 "영상 제출 필수" 공고는 후보에서 빠진다
+  min_prize_krw: 0                   # 예: 100000 → 상금 10만원 미만 제외
+  max_hours_per_week: 4              # 이번 주에 쓸 수 있는 시간
+  exclude_categories:
+    - 설문·앱테크
+  require_submission_draft: true     # 적격+임박 공고는 항상 초안까지 준비
+
+notes: |
+  - 나이 제한은 '만 나이' 기준으로 본다. '만 19세 이상'은 현재 부적격이다.
+  - 학생·청소년 대상 여부를 자격의 핵심으로 본다.
+  - 이미 신청한 공고는 다시 추천하지 않는다.
+  - 외부로 나가는 행동(제출·메일 발송)은 절대 스스로 하지 않는다.
